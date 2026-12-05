@@ -38,12 +38,13 @@ a:focus-visible {
 }
 
 .header {
-  height: 78px;
-  padding: 0 9%;
+  min-height: 78px;
+  padding: 14px 7%;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  background: #ffffff;
+  gap: 24px;
+  background: #fff;
   border-bottom: 1px solid #edf0f5;
   position: sticky;
   top: 0;
@@ -51,6 +52,7 @@ a:focus-visible {
 }
 
 .logo {
+  flex-shrink: 0;
   font-size: 25px;
   font-weight: 800;
   letter-spacing: -1px;
@@ -63,15 +65,17 @@ a:focus-visible {
 
 .nav {
   display: flex;
-  gap: 35px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 13px 22px;
 }
 
 .nav a {
-  font-size: 12px;
+  font-size: 11px;
   font-weight: 700;
-  letter-spacing: 1px;
+  letter-spacing: .6px;
   color: #64718a;
-  transition: color 0.2s;
+  transition: color .2s;
 }
 
 .nav a:hover {
@@ -79,8 +83,8 @@ a:focus-visible {
 }
 
 .hero-section {
-  min-height: 620px;
-  padding: 100px 12%;
+  min-height: 600px;
+  padding: 95px 12%;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -89,7 +93,7 @@ a:focus-visible {
 }
 
 .hero-content {
-  max-width: 650px;
+  max-width: 700px;
 }
 
 .eyebrow,
@@ -102,8 +106,8 @@ a:focus-visible {
 }
 
 .hero-content h1 {
-  font-size: clamp(38px, 5vw, 62px);
-  line-height: 1.35;
+  font-size: clamp(36px, 4.5vw, 58px);
+  line-height: 1.4;
   letter-spacing: -2px;
   color: #142442;
   margin: 0 0 25px;
@@ -127,10 +131,10 @@ a:focus-visible {
   padding: 15px 24px;
   border-radius: 5px;
   background: #192d50;
-  color: #ffffff;
+  color: #fff;
   font-size: 13px;
   font-weight: 700;
-  transition: background 0.2s, transform 0.2s;
+  transition: background .2s, transform .2s;
 }
 
 .primary-button:hover {
@@ -143,10 +147,10 @@ a:focus-visible {
   min-width: 250px;
   padding: 35px 28px;
   background: #192d50;
-  color: #ffffff;
+  color: #fff;
   border-radius: 12px;
   text-align: center;
-  box-shadow: 0 20px 45px rgba(25, 45, 80, 0.16);
+  box-shadow: 0 20px 45px rgba(25, 45, 80, .16);
 }
 
 .card-label {
@@ -163,7 +167,7 @@ a:focus-visible {
   place-items: center;
   border: 1px solid #8098c2;
   border-radius: 50%;
-  color: #ffffff;
+  color: #fff;
   font-size: 45px;
   font-weight: 800;
 }
@@ -192,8 +196,8 @@ a:focus-visible {
 }
 
 .section {
-  padding: 105px 12%;
-  scroll-margin-top: 75px;
+  padding: 95px 12%;
+  scroll-margin-top: 95px;
 }
 
 .section-title {
@@ -204,10 +208,30 @@ a:focus-visible {
 }
 
 .section-description {
-  margin: 0 0 45px;
+  margin: 0 0 40px;
   color: #7b8799;
   font-size: 14px;
   line-height: 1.8;
+}
+
+.about-story {
+  max-width: 900px;
+  margin-bottom: 38px;
+}
+
+.about-story p {
+  color: #53627a;
+  font-size: 14px;
+  line-height: 2;
+  margin: 0 0 15px;
+}
+
+.about-story .about-highlight {
+  padding: 18px 22px;
+  border-left: 3px solid #7896d0;
+  background: #f4f7fc;
+  color: #263c60;
+  font-weight: 600;
 }
 
 .about-grid {
@@ -217,17 +241,17 @@ a:focus-visible {
 }
 
 .info-card {
-  min-height: 205px;
-  padding: 28px;
+  min-height: 190px;
+  padding: 27px;
   border: 1px solid #e8edf5;
   border-radius: 8px;
-  background: #ffffff;
-  transition: transform 0.2s, box-shadow 0.2s;
+  background: #fff;
+  transition: transform .2s, box-shadow .2s;
 }
 
 .info-card:hover {
   transform: translateY(-5px);
-  box-shadow: 0 12px 30px rgba(25, 45, 80, 0.08);
+  box-shadow: 0 12px 30px rgba(25, 45, 80, .08);
 }
 
 .info-number {
@@ -237,21 +261,86 @@ a:focus-visible {
 }
 
 .info-card h3 {
-  margin: 20px 0 13px;
+  margin: 18px 0 13px;
   color: #263c60;
   font-size: 12px;
   letter-spacing: 1px;
 }
 
 .info-card p {
-  font-size: 16px;
+  font-size: 15px;
   font-weight: 700;
   color: #253653;
+  margin: 10px 0;
 }
 
 .info-card small {
   color: #8994a5;
   font-size: 12px;
+  line-height: 1.7;
+}
+
+
+.timeline {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.timeline-item {
+  padding: 27px 28px;
+  border: 1px solid #e8edf5;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.timeline-date {
+  margin: 0 0 14px;
+  color: #6686c7;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .5px;
+}
+
+.timeline-item h3 {
+  margin: 0 0 10px;
+  color: #1d3152;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.timeline-role {
+  margin: 0 0 12px;
+  color: #405575;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.8;
+}
+
+.timeline-detail {
+  margin: 12px 0 0;
+  color: #7b8799;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.timeline-item ul {
+  margin: 10px 0;
+  padding-left: 19px;
+  color: #53627a;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.status-label {
+  display: inline-block;
+  margin-top: 13px;
+  padding: 5px 10px;
+  border-radius: 20px;
+  background: #edf3ff;
+  color: #456cb8;
+  font-size: 11px;
+  font-weight: 700;
 }
 
 .dark-section {
@@ -259,7 +348,7 @@ a:focus-visible {
 }
 
 .dark-section .section-title {
-  color: #ffffff;
+  color: #fff;
 }
 
 .dark-section .section-description {
@@ -297,12 +386,19 @@ a:focus-visible {
   font-size: 14px;
 }
 
+.skill-note {
+  margin: 22px 0 0;
+  color: #aebbd0;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
 .project-card {
   padding: 40px;
   border: 1px solid #e5eaf2;
   border-radius: 10px;
-  background: #ffffff;
-  box-shadow: 0 10px 35px rgba(25, 45, 80, 0.05);
+  background: #fff;
+  box-shadow: 0 10px 35px rgba(25, 45, 80, .05);
 }
 
 .project-top {
@@ -374,6 +470,38 @@ a:focus-visible {
   margin: 0;
 }
 
+.cert-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.cert-card {
+  padding: 24px;
+  border: 1px solid #40516c;
+  border-radius: 8px;
+  background: #203653;
+}
+
+.cert-status {
+  color: #a9c0ed;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.cert-card h3 {
+  margin: 12px 0 8px;
+  color: #fff;
+  font-size: 18px;
+}
+
+.cert-card p {
+  margin: 0;
+  color: #c0cde2;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
 .strength-list {
   display: flex;
   flex-direction: column;
@@ -384,24 +512,25 @@ a:focus-visible {
   display: flex;
   gap: 30px;
   padding: 30px 0;
-  border-bottom: 1px solid #40516c;
+  border-bottom: 1px solid #e2e8f1;
 }
 
 .strength-item>span {
-  color: #9bb4e5;
+  flex-shrink: 0;
+  color: #7896d0;
   font-size: 20px;
   font-weight: 800;
 }
 
 .strength-item h3 {
   margin: 0 0 12px;
-  color: #ffffff;
+  color: #1d3152;
   font-size: 18px;
 }
 
 .strength-item p {
   margin: 0;
-  color: #b2bfd3;
+  color: #66758d;
   font-size: 13px;
   line-height: 1.9;
 }
@@ -415,7 +544,7 @@ a:focus-visible {
 .closing-section h2 {
   margin: 15px 0;
   color: #192d50;
-  font-size: 32px;
+  font-size: 30px;
 }
 
 .closing-section>p:not(.section-label) {
@@ -436,47 +565,41 @@ a:focus-visible {
   letter-spacing: 1px;
 }
 
-/* 태블릿 및 작은 노트북 */
-@media (max-width: 900px) {
+@media (max-width: 1000px) {
   .header {
-    padding: 0 5%;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+    padding: 16px 6%;
+  }
+
+  .nav {
+    justify-content: flex-start;
   }
 
   .hero-section {
-    padding: 80px 7%;
+    padding: 75px 7%;
     gap: 30px;
   }
 
   .section {
-    padding: 85px 7%;
+    padding: 80px 7%;
   }
 
   .about-grid,
   .skills-grid {
     gap: 14px;
   }
-
-  .info-card,
-  .skill-card {
-    padding: 22px;
-  }
 }
 
-/* 모바일 */
 @media (max-width: 650px) {
   .header {
-    height: auto;
     min-height: 70px;
-    padding: 18px 5%;
-    flex-direction: column;
-    gap: 15px;
+    padding: 16px 5%;
   }
 
   .nav {
-    width: 100%;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 14px 20px;
+    gap: 12px 16px;
   }
 
   .nav a {
@@ -485,13 +608,13 @@ a:focus-visible {
 
   .hero-section {
     min-height: auto;
-    padding: 75px 7%;
+    padding: 65px 7%;
     flex-direction: column;
     align-items: flex-start;
   }
 
   .hero-content h1 {
-    font-size: 39px;
+    font-size: 36px;
   }
 
   .hero-description {
@@ -505,7 +628,7 @@ a:focus-visible {
   }
 
   .section {
-    padding: 75px 7%;
+    padding: 70px 7%;
   }
 
   .section-title {
@@ -513,7 +636,9 @@ a:focus-visible {
   }
 
   .about-grid,
-  .skills-grid {
+  .skills-grid,
+  .timeline,
+  .cert-grid {
     grid-template-columns: 1fr;
   }
 
@@ -548,7 +673,7 @@ a:focus-visible {
   }
 
   .closing-section h2 {
-    font-size: 25px;
+    font-size: 24px;
   }
 
   .footer {
@@ -566,7 +691,7 @@ a:focus-visible {
   *,
   *::before,
   *::after {
-    transition-duration: 0.01ms !important;
-    animation-duration: 0.01ms !important;
+    transition-duration: .01ms !important;
+    animation-duration: .01ms !important;
   }
 }
