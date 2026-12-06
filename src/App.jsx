@@ -66,17 +66,18 @@ function App() {
           </div>
           <div className="about-grid">
             <article className="info-card">
-              <span className="info-number">01</span>
-              <h3>USER PERSPECTIVE</h3>
-              <p>디지털 마케팅 경험</p>
-              <small>콘텐츠 운영 · 키워드 분석 · 유입 및 전환 분석</small>
-            </article>
-            <article className="info-card">
               <span className="info-number">02</span>
               <h3>FIELD EXPERIENCE</h3>
               <p>반도체 생산 현장 경험</p>
               <small>정밀 검사 · 작업 기준 준수 · 약 3년 10개월</small>
             </article>
+            <article className="info-card">
+              <span className="info-number">01</span>
+              <h3>USER PERSPECTIVE</h3>
+              <p>디지털 마케팅 경험</p>
+              <small>콘텐츠 운영 · 키워드 분석 · 유입 및 전환 분석</small>
+            </article>
+
             <article className="info-card">
               <span className="info-number">03</span>
               <h3>IT LEARNING</h3>
