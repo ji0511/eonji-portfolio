@@ -260,7 +260,7 @@ function App() {
 
             <article className="cert-card">
               <span className="cert-status">취득</span>
-              <h3>컴퓨터그래픽그래픽기능사</h3>
+              <h3>컴퓨터그래픽기능사</h3>
               <p>2023.09</p>
             </article>
 

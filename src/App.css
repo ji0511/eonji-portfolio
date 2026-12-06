@@ -33,7 +33,7 @@ a {
 }
 
 a:focus-visible {
-  outline: 3px solid #8ca9e8;
+  outline: 3px solid #526fa8;
   outline-offset: 5px;
 }
 
@@ -98,7 +98,7 @@ a:focus-visible {
 
 .eyebrow,
 .section-label {
-  color: #6686c7;
+  color: #4f6fae;
   font-size: 12px;
   font-weight: 800;
   letter-spacing: 2px;
@@ -118,7 +118,7 @@ a:focus-visible {
 }
 
 .hero-description {
-  color: #68758b;
+  color: #4f6fae;
   line-height: 2;
   font-size: 15px;
   margin-bottom: 35px;
@@ -209,12 +209,12 @@ a:focus-visible {
 
 .section-description {
   margin: 0 0 40px;
-  color: #7b8799;
+  color: #68758b;
   font-size: 14px;
   line-height: 1.8;
 }
 
-
+/* About */
 .about-story {
   max-width: 1100px;
   margin-bottom: 38px;
@@ -256,7 +256,7 @@ a:focus-visible {
 }
 
 .info-number {
-  color: #7794ce;
+  color: #526fa8;
   font-size: 13px;
   font-weight: 800;
 }
@@ -276,12 +276,12 @@ a:focus-visible {
 }
 
 .info-card small {
-  color: #8994a5;
+  color: #68758b;
   font-size: 12px;
   line-height: 1.7;
 }
 
-
+/* Career */
 .timeline {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -297,7 +297,7 @@ a:focus-visible {
 
 .timeline-date {
   margin: 0 0 14px;
-  color: #6686c7;
+  color: #4f6fae;
   font-size: 12px;
   font-weight: 800;
   letter-spacing: .5px;
@@ -320,7 +320,7 @@ a:focus-visible {
 
 .timeline-detail {
   margin: 12px 0 0;
-  color: #7b8799;
+  color: #68758b;
   font-size: 12px;
   line-height: 1.8;
 }
@@ -344,6 +344,7 @@ a:focus-visible {
   font-weight: 700;
 }
 
+/* Skills */
 .dark-section {
   background: #172943;
 }
@@ -394,6 +395,7 @@ a:focus-visible {
   line-height: 1.8;
 }
 
+/* Projects */
 .project-card {
   padding: 40px;
   border: 1px solid #e5eaf2;
@@ -410,14 +412,14 @@ a:focus-visible {
 }
 
 .project-type {
-  color: #6686c7;
+  color: #4f6fae;
   font-size: 11px;
   font-weight: 800;
   letter-spacing: 1px;
 }
 
 .project-date {
-  color: #9aa5b5;
+  color: #68758b;
   font-size: 12px;
 }
 
@@ -428,7 +430,7 @@ a:focus-visible {
 }
 
 .project-card>p {
-  color: #758196;
+  color: #68758b;
   font-size: 14px;
   line-height: 1.9;
 }
@@ -443,7 +445,7 @@ a:focus-visible {
 }
 
 .project-details strong {
-  color: #6482bd;
+  color: #4f6fae;
   font-size: 11px;
   letter-spacing: 1px;
 }
@@ -471,6 +473,7 @@ a:focus-visible {
   margin: 0;
 }
 
+/* Certifications */
 .cert-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -503,6 +506,7 @@ a:focus-visible {
   line-height: 1.7;
 }
 
+/* Strengths */
 .strength-list {
   display: flex;
   flex-direction: column;
@@ -518,7 +522,7 @@ a:focus-visible {
 
 .strength-item>span {
   flex-shrink: 0;
-  color: #7896d0;
+  color: #526fa8;
   font-size: 20px;
   font-weight: 800;
 }
@@ -536,6 +540,7 @@ a:focus-visible {
   line-height: 1.9;
 }
 
+/* Closing */
 .closing-section {
   padding: 100px 20px;
   text-align: center;
@@ -550,10 +555,11 @@ a:focus-visible {
 
 .closing-section>p:not(.section-label) {
   margin-bottom: 30px;
-  color: #78859a;
+  color: #4f6fae;
   font-size: 14px;
 }
 
+/* Footer */
 .footer {
   min-height: 85px;
   padding: 25px 9%;
@@ -566,6 +572,7 @@ a:focus-visible {
   letter-spacing: 1px;
 }
 
+/* Tablet */
 @media (max-width: 1000px) {
   .header {
     align-items: flex-start;
@@ -593,6 +600,7 @@ a:focus-visible {
   }
 }
 
+/* Mobile */
 @media (max-width: 650px) {
   .header {
     min-height: 70px;
@@ -684,6 +692,7 @@ a:focus-visible {
   }
 }
 
+/* 접근성: 동작 줄이기 설정 */
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
