@@ -36,7 +36,7 @@ function App() {
           </div>
           <div className="hero-card">
             <p className="card-label">MY PROFILE</p>
-            <div className="profile-mark">U.</div>
+            <div className="profile-mark">E</div>
             <h2>EONJI</h2>
             <p>IT · Development · Infrastructure</p>
             <div className="profile-line"></div>
@@ -197,6 +197,14 @@ function App() {
               <div><strong>LEARNING</strong><p>프론트엔드와 백엔드 API 연동 및 데이터 처리 경험</p></div>
             </div>
             <div className="project-award">
+              <a
+                href="https://docs.google.com/presentation/d/11fbbeuI8Y9AFA3_f4Z3G8gY6gf_JIE2L/edit?usp=sharing&ouid=110589342790403742894&rtpof=true&sd=true"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="primary-button"
+              >
+                프로젝트 발표 자료 보기 ↗
+              </a>
               <span>🏆</span><p>2025 대구 지역 ICT 프로젝트 발표 장려상</p>
             </div>
           </article>
@@ -252,7 +260,7 @@ function App() {
 
             <article className="cert-card">
               <span className="cert-status">취득</span>
-              <h3>컴퓨터그래픽기능사</h3>
+              <h3>컴퓨터그래픽그래픽기능사</h3>
               <p>2023.09</p>
             </article>
 
