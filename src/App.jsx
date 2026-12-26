@@ -178,7 +178,7 @@ function App() {
           <p className="section-label">04 / PROJECTS</p>
           <h2 className="section-title">프로젝트 경험</h2>
           <p className="section-description">
-            학습한 기술을 팀 프로젝트에 적용해 웹 서비스 기능을 구현했습니다.
+            팀 프로젝트와 개인 과제를 통해 웹 서비스 구현부터 사용자 데이터 관리, 인증까지 다양한 경험을 쌓았습니다.
           </p>
           <article className="project-card">
             <div className="project-top">
@@ -206,6 +206,78 @@ function App() {
                 프로젝트 발표 자료 보기 ↗
               </a>
               <span>🏆</span><p>2025 대구 지역 ICT 프로젝트 발표 장려상</p>
+            </div>
+          </article>
+          <article className="project-card personal-projects">
+            <div className="project-top">
+              <span className="project-type">PERSONAL ASSIGNMENTS</span>
+              <span className="project-date">2026</span>
+            </div>
+            <h3>개인 과제 및 학습 결과물</h3>
+            <p>
+              개인 과제를 수행하며 웹 개발, 사용자 데이터 관리,
+              인증 및 서비스 구현 경험을 쌓았습니다.
+            </p>
+            <div className="project-details">
+              <div>
+                <strong>01 · 개인 포트폴리오</strong>
+                <p>
+                  <a href="https://github.com/ji0511/eonji-portfolio" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                  {' · '}
+                  <a href="https://eonji-portfolio.vercel.app/" target="_blank" rel="noopener noreferrer">LIVE DEMO ↗</a>
+                </p>
+              </div>
+              <div>
+                <strong>02 · 편의점 운영 게임</strong>
+                <p>
+                  <a href="https://github.com/ji0511/today-yummy-store" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                  {' · '}
+                  <a href="https://today-yummy-store-9b7uoa50g-ji0511.vercel.app/" target="_blank" rel="noopener noreferrer">LIVE DEMO ↗</a>
+                </p>
+              </div>
+              <div>
+                <strong>03 · 이미지 문구 편집기</strong>
+                <p>
+                  <a href="https://github.com/ji0511/image-text-editor" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                  {' · '}
+                  <a href="https://image-text-editor-blush.vercel.app/" target="_blank" rel="noopener noreferrer">LIVE DEMO ↗</a>
+                </p>
+              </div>
+              <div>
+                <strong>04 · 환율 대시보드</strong>
+                <p>
+                  <a href="https://github.com/ji0511/t04-dashboard" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                  {' · '}
+                  <a href="https://t04-dashboard-fgofhihbm-ji0511.vercel.app/" target="_blank" rel="noopener noreferrer">LIVE DEMO ↗</a>
+                </p>
+              </div>
+              <div>
+                <strong>05 · AI 간 프롬프트 협력</strong>
+                <p>AI 간 프롬프트를 주고받으며 소통과 협력을 수행한 과제</p>
+              </div>
+              <div>
+                <strong>06 · Plan-Do-See</strong>
+                <p>
+                  <a href="https://github.com/ji0511/T06-Plan-Do-See" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                  {' · '}
+                  <a href="https://t06-plan-do-see-delta.vercel.app/" target="_blank" rel="noopener noreferrer">LIVE DEMO ↗</a>
+                </p>
+              </div>
+              <div>
+                <strong>07 · 사용자별 데이터 접근 제어</strong>
+                <p>
+                  사용자별로 다른 데이터가 조회되도록 확장한 과제 ·{' '}
+                  <a href="https://t07-plan-do-see-beta.vercel.app/" target="_blank" rel="noopener noreferrer">LIVE DEMO ↗</a>
+                </p>
+              </div>
+              <div>
+                <strong>08 · WebAuthn 패스키 인증</strong>
+                <p>
+                  <a href="https://github.com/ji0511/eonji-personal-site" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                  {' · '}
+                  <a href="https://t07-plan-do-see-beta.vercel.app/" target="_blank" rel="noopener noreferrer">LIVE DEMO ↗</a>
+                </p>
+              </div>
             </div>
           </article>
         </section>
@@ -306,26 +378,54 @@ function App() {
           <p className="section-label">07 / STRENGTHS</p>
           <h2 className="section-title">경험으로 증명하는 강점</h2>
           <p className="section-description">이전 경력과 IT 학습 과정에서 쌓은 역량입니다.</p>
+
           <div className="strength-list light-strength-list">
             <article className="strength-item">
               <span>01</span>
               <div>
-                <h3>사용자 관점에서 생각하는 능력</h3>
-                <p>온라인 마케팅 업무에서 블로그·카페·홈페이지 콘텐츠를 운영하고 키워드와 유입·전환을 분석했습니다. 이를 통해 정보를 찾는 사람의 관점에서 콘텐츠와 서비스를 바라보는 경험을 쌓았습니다.</p>
+                <h3>성실함과 꾸준한 실행력</h3>
+                <p>
+                  여러 과제가 주어졌을 때 해야 할 일을 미리 확인하고
+                  우선순위를 정해 꾸준히 수행했습니다. 시험을 준비하는
+                  동안에도 김천과 대구를 오가며 공부를 이어갔고,
+                  방어전처럼 단계별 제한 시간이 있는 과제도 미리 준비하며
+                  주어진 일을 책임감 있게 마무리하려 노력했습니다.
+                  동료들 역시 여러 과제의 시간을 미리 계산하고 여유 있게
+                  준비하는 점을 장점으로 평가했습니다.
+                </p>
               </div>
             </article>
+
             <article className="strength-item">
               <span>02</span>
               <div>
-                <h3>정확성과 지속적인 관찰</h3>
-                <p>반도체 생산 현장에서 약 3년 10개월간 근무하며 정해진 작업 기준과 절차를 준수했습니다. 이러한 경험은 서버와 네트워크 상태를 꾸준히 확인하고 작은 이상 징후도 주의 깊게 살피는 태도의 기반이 되었습니다.</p>
+                <h3>관찰력과 맞춤 배려</h3>
+                <p>
+                  상대방의 평소 취향과 상황을 세심하게 살피고 기억해
+                  그 사람에게 맞는 방식으로 배려하려고 합니다.
+                  카페에서 디카페인 음료를 주로 마시는 사람에게
+                  디카페인 커피를 챙기고, 군것질을 즐기지 않는 사람에게는
+                  간식 대신 비타민을 선물한 경험이 있습니다.
+                  동료들도 평소 사람들을 관찰하고 작은 부분을 기억하며,
+                  다른 사람의 이야기를 잘 듣고 공감하는 점을 장점으로
+                  이야기했습니다.
+                </p>
               </div>
             </article>
+
             <article className="strength-item">
               <span>03</span>
               <div>
-                <h3>새로운 분야에 도전하고 적용하는 학습력</h3>
-                <p>반도체 생산 현장과 온라인 마케팅 업무를 경험한 뒤 Java 풀스택 교육을 수료하고 팀 프로젝트에서 공지사항 및 회원 관련 기능을 구현했습니다. 현재는 Linux·네트워크·보안 분야로 학습을 확장하고 있습니다.</p>
+                <h3>끈기와 새로운 도전</h3>
+                <p>
+                  익숙하지 않은 분야에서도 쉽게 포기하지 않고
+                  배우며 해결 방법을 찾아갑니다. 정보처리기사 실기 시험을
+                  위해 약 3개월간 준비했고, 아쉬운 결과를 받은 뒤에도
+                  무기력하게 멈춰 있기보다 새로운 직업교육을 신청해
+                  다시 배움을 이어갔습니다. 과제 수행 중 해결하지 못한
+                  문제도 동료에게 도움을 구하며 끝까지 해결하려고
+                  노력했습니다.
+                </p>
               </div>
             </article>
           </div>
